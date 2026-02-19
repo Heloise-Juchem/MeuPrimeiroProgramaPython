@@ -40,6 +40,7 @@ print("Operadores Lógicos")
 print(f"{num3} > {num4} e {num3} == {num4} = {num2} = {num3 > num4 and num3 == num4}")
 print(f"{num3} > {num4} ou {num3} == {num4} = {num2} = {num3 > num4 or num3 == num4}")
 print(f"{num3} > {num4} e não {num3} == {num4} = {num2} = {num3 > num4 and not num3 == num4}")
+print("Esse programa foi feito por Heloise")
 
 
 
